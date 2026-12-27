@@ -1,68 +1,51 @@
-<!-- Layout after DenverCoder1/DenverCoder1 (centered typing header + link row) and anuraghazra's pinned-project grid, with screenshots instead of cards. -->
+# [![Rayina Ilham, engineer and editor. A pink silhouette in round glasses against a vinyl record.](./resources/sleeve.png)](https://rayin.my.id/)
 
-<h1 align="center">Rayina Ilham</h1>
+I’m **Ray**, a software engineer and video editor from Indonesia. I built [Clip-Autosubs](https://github.com/rayinailham/Clip-Autosubs) so each word lights up as you hear it.
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Backend+engineer+from+Indonesia;Go+services%2C+some+Python;Founder+of+FutureGuide;Clipping+Hololive+on+the+side&font=JetBrains+Mono&center=true&vCenter=true&width=440&height=40&size=20&color=58A6FF&pause=1200" alt="Backend engineer from Indonesia" />
-  </a>
-</p>
+**[Explore both sides at rayin.my.id](https://rayin.my.id/)** · [Guestbook](https://github.com/rayinailham/rayinailham/issues?q=is%3Aissue+in%3Atitle+Guestbook)
 
-<p align="center">
-  <a href="https://rayin-observatory.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/rayinailham"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:rayinailham9@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<p align="center"><img src="./resources/flower.png" alt="Pink ASCII flower with a green stem"></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Cts%2Cpy%2Cpostgres%2Credis%2Crabbitmq%2Cdocker%2Cnginx%2Creact%2Cvue%2Cthreejs%2Clinux%2Carch&amp;theme=light">
-    <img alt="Go, TypeScript, Python, PostgreSQL, Redis, RabbitMQ, Docker, Nginx, React, Vue, Three.js, Linux, Arch" src="https://skillicons.dev/icons?i=go%2Cts%2Cpy%2Cpostgres%2Credis%2Crabbitmq%2Cdocker%2Cnginx%2Creact%2Cvue%2Cthreejs%2Clinux%2Carch&amp;theme=dark">
-  </picture>
-</p>
-
-## Featured
-
-<table>
-  <tr>
-    <td colspan="2">
-      <a href="https://rayin-observatory.vercel.app"><img src="./resources/featured/observatory.jpg" alt="Rayin Observatory" width="100%"></a>
-      <br><b><a href="https://rayin-observatory.vercel.app">Rayin Observatory</a></b>: my portfolio as a night observatory. Next.js, React Three Fiber, GSAP, Lenis.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/rayinailham/re-casette-scroll"><img src="./resources/featured/casette.jpg" alt="RE:Casette" width="100%"></a>
-      <br><b><a href="https://github.com/rayinailham/re-casette-scroll">RE:Casette</a></b>: ten films, ten games, one WebGL disc shelf. Three.js, GSAP. Motion study after Ravi Klaassens' A24 gallery.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/rayinailham/re-type-garden"><img src="./resources/featured/type-garden.jpg" alt="RE: Type Garden" width="100%"></a>
-      <br><b><a href="https://github.com/rayinailham/re-type-garden">RE: Type Garden</a></b>: type, and roses grow out of the letters. Rebuild of Akshat Agarwal's Type Garden.
-    </td>
-  </tr>
-</table>
-
-## Building
-
-- **[FutureGuide](https://github.com/WIS-futureguide)**: career guidance platform I founded. Go microservices, RAG on Gemini, QRIS payments, Docker.
-- **Kairos** (WIP): desktop app that finds clip-worthy moments in long VODs from transcript and chat. Python, PyQt6, yt-dlp, FFmpeg.
-- **[Clip-Autosubs](https://github.com/rayinailham/Clip-Autosubs)**: animated captions for clips, automatically. WhisperX, FFmpeg, CUDA.
-- **Kanon** (private): AI interviewer that grades major readiness, with human review on low confidence. TypeScript, RabbitMQ, Gemini.
-- **[SurgeLine](https://github.com/rayinailham/surgeline)**: bulk web-form submission from Excel, crash-safe queue, parallel Playwright.
-
-## On the second monitor
+## ![Side A · Systems](./resources/side-a.png)
 
 <p>
-  <img alt="Hoshimachi Suisei" src="./resources/Suichan%20kawaii.gif" width="46%">
-  &nbsp;
-  <img alt="Isaki Riona" src="./resources/riona%20kawaii.gif" width="46%">
+  <a href="https://rayin.my.id/work/futureguide"><img src="./resources/featured/futureguide.webp" width="49%" alt="FutureGuide’s career assessment opens on an island with Kompi, a blue guide holding a flag."></a>
+  <a href="https://rayin.my.id/work/keysheet"><img src="./resources/featured/keysheet.webp" width="49%" alt="Keysheet jumps to the millionth CSV row with Ctrl + End."></a>
 </p>
 
-[Hoshimachi Suisei](https://www.youtube.com/@HoshimachiSuisei) and [Isaki Riona](https://www.youtube.com/@IsakiRiona).
+**[A1 · FutureGuide](https://rayin.my.id/work/futureguide)** — I founded this career guidance platform. I designed the Go backend, built the Next.js staff tools and handle deployments. One PostgreSQL transaction saves the answers, payment and report request together.
+
+Gemini writes each report using sources matched to the answers. In a local Docker test with a mock model, **all 120 assessments** finished with no lost or duplicate jobs.
+
+**[A2 · Keysheet](https://rayin.my.id/work/keysheet)** — My Rust CSV reader marks every 64th row. The index for **20 million rows** took 5 MB. The 1.85 GB file stayed on disk.
+
+**[A3 · Pantheon](https://rayin.my.id/work/pantheon)** — I send a voice note. My laptop transcribes it, wakes the right agent and sends screenshots back. Builds and video exports take turns.
+
+**[A4 · Kanon](https://rayin.my.id/work/kanon)** — I built an AI interviewer with TypeScript, RabbitMQ and Gemini. When the model is unsure of a score, a human gets the final say.
+
+## ![Side B · Studio](./resources/side-b.png)
+
+<p>
+  <a href="https://rayin.my.id/work/casette"><img src="./resources/featured/casette.jpg" width="50%" alt="RE:Casette displays films as discs on a curved shelf."></a>
+  <a href="https://rayin.my.id/work/type-garden"><img src="./resources/featured/type-garden.jpg" width="48%" alt="Red roses and blue vines weave through white letters in RE:Type Garden."></a>
+</p>
+
+**[B1 · RE:Casette](https://github.com/rayinailham/re-casette-scroll)** — Ten films and ten games on a Three.js shelf. I rebuilt the motion of Ravi Klaassens’ A24 gallery with GSAP.
+
+**[B2 · RE:Type Garden](https://github.com/rayinailham/re-type-garden)** — Type to grow roses. Hit Backspace to wilt them. I rebuilt Akshat Agarwal’s original and tested both interactions with Playwright.
+
+<p>
+  <a href="https://rayin.my.id/work/rayinclips"><img src="./resources/featured/clips-2.webp" width="52%" alt="RayinClips thumbnail with two Hololive streamers arguing over a blue balloon."></a>
+  <a href="https://rayin.my.id/work/photo-studio"><img src="./resources/featured/red.webp" width="22%" alt="Photo Studio, red monochrome graduation portrait on a staircase."><img src="./resources/featured/blue.webp" width="22%" alt="Photo Studio, blue monochrome portrait framed by leaves."></a>
+</p>
+
+**[B3 · RayinClips](https://rayin.my.id/work/rayinclips)** — I cut Hololive streams, write English subtitles and draw thumbnails. I check each thumbnail at 160 × 90 pixels. [Clipping Forge](https://rayin.my.id/work/clipping-forge) checks how fast you have to read.
+
+**[B4 · Photo Studio](https://rayin.my.id/work/photo-studio)** — I picked 35 frames from 488 graduation photos. With masks and curves, I pushed two portraits as far as one colour could take them.
 
 ---
 
 <p align="center">
-  Indonesian · English · learning Japanese<br>
-  <a href="https://github.com/rayinailham/rayinailham/issues/new?template=guestbook.yml">Sign the guestbook</a> · <a href="https://github.com/rayinailham/rayinailham/issues?q=is%3Aissue+in%3Atitle+Guestbook">read it</a>
+  <strong>What should I make next?</strong><br>
+  <a href="https://github.com/rayinailham/rayinailham/issues/new?template=guestbook.yml">Sign the guestbook</a> · <a href="https://github.com/rayinailham/rayinailham/issues?q=is%3Aissue+in%3Atitle+Guestbook">Read entries</a>
 </p>
