@@ -4,7 +4,7 @@ I’m **Ray**, a software engineer and video editor from Indonesia. I built [Cli
 
 **[Explore both sides at rayin.my.id](https://rayin.my.id/)** · [Guestbook](https://github.com/rayinailham/rayinailham/issues?q=is%3Aissue+in%3Atitle+Guestbook)
 
-<p align="center"><img src="./resources/flower.png" alt="Pink ASCII flower with a green stem"></p>
+<p align="center"><img src="./resources/flower.gif" alt="Animated pink ASCII flower with a green stem"></p>
 
 ## ![Side A · Systems](./resources/side-a.png)
 
